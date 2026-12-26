@@ -2,7 +2,8 @@
 // directory and writes the dossier the judges read. Original game code lives
 // in game/index.html; this file only packages it for the competition.
 const ENTRY_TITLE = "Ember Vale";
-console.log(`Packaging ${ENTRY_TITLE} for make.fun`);
+const ENTRY_TAGLINE = "Cross the valley, help the townsfolk, light the festival.";
+console.log(`Packaging ${ENTRY_TITLE} for make.fun: ${ENTRY_TAGLINE}`);
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
